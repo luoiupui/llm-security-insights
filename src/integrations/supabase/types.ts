@@ -20,7 +20,7 @@ export type Database = {
           id: string
           language: string
           license: string
-          metadata: Json
+          metadata: NonNullable<Json>
           publisher: string
           raw_text: string
           retrieved_at: string
@@ -29,12 +29,13 @@ export type Database = {
           stratum: string
           title: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
           language?: string
           license: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           publisher: string
           raw_text: string
           retrieved_at?: string
@@ -48,7 +49,7 @@ export type Database = {
           id?: string
           language?: string
           license?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           publisher?: string
           raw_text?: string
           retrieved_at?: string
@@ -73,6 +74,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           case_id: string
           created_at?: string
@@ -119,6 +121,7 @@ export type Database = {
           metadata: Json | null
           name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -152,6 +155,7 @@ export type Database = {
           report_id: string | null
           temporal_order: number | null
         }
+        ComputedFields: never
         Insert: {
           causal_type: string
           cause: string
@@ -198,10 +202,11 @@ export type Database = {
           rule_key: string
           status: string
           taxonomy: string
-          then_violation: Json
+          then_violation: NonNullable<Json>
           updated_at: string
-          when_pattern: Json
+          when_pattern: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           domain?: string | null
@@ -213,9 +218,9 @@ export type Database = {
           rule_key: string
           status?: string
           taxonomy: string
-          then_violation: Json
+          then_violation: NonNullable<Json>
           updated_at?: string
-          when_pattern: Json
+          when_pattern: NonNullable<Json>
         }
         Update: {
           created_at?: string
@@ -228,9 +233,9 @@ export type Database = {
           rule_key?: string
           status?: string
           taxonomy?: string
-          then_violation?: Json
+          then_violation?: NonNullable<Json>
           updated_at?: string
-          when_pattern?: Json
+          when_pattern?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -244,11 +249,12 @@ export type Database = {
           flow_ref: string
           fusion_method: string
           id: string
-          provenance: Json
+          provenance: NonNullable<Json>
           report_id: string | null
           ttp_name: string
           ttp_ref: string | null
         }
+        ComputedFields: never
         Insert: {
           conf_behavioral: number
           conf_narrative: number
@@ -258,7 +264,7 @@ export type Database = {
           flow_ref: string
           fusion_method?: string
           id?: string
-          provenance?: Json
+          provenance?: NonNullable<Json>
           report_id?: string | null
           ttp_name: string
           ttp_ref?: string | null
@@ -272,7 +278,7 @@ export type Database = {
           flow_ref?: string
           fusion_method?: string
           id?: string
-          provenance?: Json
+          provenance?: NonNullable<Json>
           report_id?: string | null
           ttp_name?: string
           ttp_ref?: string | null
@@ -308,6 +314,7 @@ export type Database = {
           source_modality: string
           stix_type: string | null
         }
+        ComputedFields: never
         Insert: {
           canonical_name: string
           confidence?: number | null
@@ -355,12 +362,13 @@ export type Database = {
           inferred_participants: string[]
           node_ids: string[]
           pathway: string
-          qualifiers: Json
+          qualifiers: NonNullable<Json>
           relation_type: string
           report_id: string | null
-          roles: Json
+          roles: NonNullable<Json>
           source_passage: string | null
         }
+        ComputedFields: never
         Insert: {
           confidence?: number
           created_at?: string
@@ -371,10 +379,10 @@ export type Database = {
           inferred_participants?: string[]
           node_ids: string[]
           pathway?: string
-          qualifiers?: Json
+          qualifiers?: NonNullable<Json>
           relation_type: string
           report_id?: string | null
-          roles?: Json
+          roles?: NonNullable<Json>
           source_passage?: string | null
         }
         Update: {
@@ -387,10 +395,10 @@ export type Database = {
           inferred_participants?: string[]
           node_ids?: string[]
           pathway?: string
-          qualifiers?: Json
+          qualifiers?: NonNullable<Json>
           relation_type?: string
           report_id?: string | null
-          roles?: Json
+          roles?: NonNullable<Json>
           source_passage?: string | null
         }
         Relationships: [
@@ -405,7 +413,7 @@ export type Database = {
       }
       kg_pathway_runs: {
         Row: {
-          bench_scores: Json
+          bench_scores: NonNullable<Json>
           conflicts_count: number
           created_at: string
           credibility_score: number | null
@@ -418,8 +426,9 @@ export type Database = {
           source_label: string
           triples_count: number
         }
+        ComputedFields: never
         Insert: {
-          bench_scores?: Json
+          bench_scores?: NonNullable<Json>
           conflicts_count?: number
           created_at?: string
           credibility_score?: number | null
@@ -433,7 +442,7 @@ export type Database = {
           triples_count?: number
         }
         Update: {
-          bench_scores?: Json
+          bench_scores?: NonNullable<Json>
           conflicts_count?: number
           created_at?: string
           credibility_score?: number | null
@@ -470,6 +479,7 @@ export type Database = {
           target_canonical: string
           target_name: string
         }
+        ComputedFields: never
         Insert: {
           confidence?: number | null
           created_at?: string
@@ -509,7 +519,7 @@ export type Database = {
       kg_rule_replays: {
         Row: {
           created_at: string
-          diff: Json
+          diff: NonNullable<Json>
           id: string
           matched: boolean
           original_rule_set_version: string | null
@@ -519,9 +529,10 @@ export type Database = {
           report_id: string | null
           source_label: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          diff?: Json
+          diff?: NonNullable<Json>
           id?: string
           matched?: boolean
           original_rule_set_version?: string | null
@@ -533,7 +544,7 @@ export type Database = {
         }
         Update: {
           created_at?: string
-          diff?: Json
+          diff?: NonNullable<Json>
           id?: string
           matched?: boolean
           original_rule_set_version?: string | null
@@ -559,15 +570,16 @@ export type Database = {
           id: string
           kernel_version: string
           notes: string | null
-          rules: Json
+          rules: NonNullable<Json>
           version: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
           kernel_version: string
           notes?: string | null
-          rules?: Json
+          rules?: NonNullable<Json>
           version: string
         }
         Update: {
@@ -575,7 +587,7 @@ export type Database = {
           id?: string
           kernel_version?: string
           notes?: string | null
-          rules?: Json
+          rules?: NonNullable<Json>
           version?: string
         }
         Relationships: []
@@ -590,6 +602,7 @@ export type Database = {
           metadata: Json | null
           title: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string
@@ -625,6 +638,7 @@ export type Database = {
           stage: string
           wall_ms: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           domain?: string | null
@@ -665,6 +679,7 @@ export type Database = {
           source_type: string | null
           summary: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           embedding?: string | null
