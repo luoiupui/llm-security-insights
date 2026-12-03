@@ -230,6 +230,11 @@
       "name": "osint-dirty-data-robustness.md",
       "bytes": 14754,
       "sha256": "ce743b17572d"
+    },
+    {
+      "name": "knowledge-invariant-system-heritage.md",
+      "bytes": 5820,
+      "sha256": "79d8efdb64e6"
     }
   ],
   "stats": {
