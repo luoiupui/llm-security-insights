@@ -235,6 +235,11 @@
       "name": "knowledge-invariant-system-heritage.md",
       "bytes": 5820,
       "sha256": "79d8efdb64e6"
+    },
+    {
+      "name": "embodied_math.md",
+      "bytes": 28355,
+      "sha256": "823f4b241d2f"
     }
   ],
   "stats": {
